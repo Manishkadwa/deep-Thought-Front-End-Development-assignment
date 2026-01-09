@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Learn the art of Game Dev",
+    "description": "This is a comprehensive course on Game Development. You will learn everything from generating an idea to publishing your games to different platforms.",
+    "students": "32K",
+    "rating": "4.7"
+  },
+
+  "testimonials": [
+    {
+      "message": "This is a great course. It helped me a lot. Thank you :)",
+      "name": "Jane Cooper",
+      "company": "Developer, Sony",
+      "image": "images/testimonial-1.png"
+    },
+    {
+      "message": "Amazing Work! Well done!",
+      "name": "Jacob Jones",
+      "company": "Designer, Facebook",
+      "image": "images/testimonial-2.png"
+    }
+  ],
+
+  "courses": [
+    {
+      "title": "Game Design Essentials",
+      "duration": "8 Hrs",
+      "image": "images/course-1.png"
+    },
+    {
+      "title": "Unity Game Engine Fundamentals",
+      "duration": "15 Hrs",
+      "image": "images/course-2.png"
+    }
+  ]
+}
